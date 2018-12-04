@@ -1,5 +1,7 @@
-[How to access the GET parameters after “?” in Express?](https://stackoverflow.com/questions/17007997/how-to-access-the-get-parameters-after-in-express)  
-[4.x API](http://expressjs.com/en/api.html)
+#### How to access the GET parameters after “?” in Express?
+https://stackoverflow.com/questions/17007997/how-to-access-the-get-parameters-after-in-express
+#### 4.x API
+http://expressjs.com/en/api.html
 
 ```
 app.get('/sample/:id', routes.sample);
